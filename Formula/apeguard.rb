@@ -9,8 +9,8 @@
 class Apeguard < Formula
   desc "One-command security posture assessment — layered scans, Zero Trust mapping, multi-audience reports"
   homepage "https://github.com/pirateape/ape-guard"
-  url "https://github.com/pirateape/ape-guard/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "4dc398c7fd97ae013ec0be53ac282b0ac037d4469a3a00a25aebb9bea791d9b3"
+  url "https://github.com/pirateape/ape-guard/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "7c9a563e5b633f42ce8da6e943ce86ede92e222290974b74c9ad5a951499b1a6"
   license "Elastic-2.0"
   head "https://github.com/pirateape/ape-guard.git", branch: "main"
 
